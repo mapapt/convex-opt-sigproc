@@ -4,4 +4,13 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ismrmrd>=1.14.2",
+    "ismrmrd-python-tools",
+    "matplotlib>=3.10.9",
+    "napari[all]>=0.7.0",
+    "sigpy>=0.1.27",
+]
+
+[tool.uv.sources]
+ismrmrd-python-tools = { git = "https://github.com/ismrmrd/ismrmrd-python-tools.git" }
